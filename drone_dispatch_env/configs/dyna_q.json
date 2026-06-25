@@ -1,0 +1,11 @@
+{
+    "agent_type": "Dyna-Q",
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.01,
+    "epsilon_decay": 0.997,
+    "n_planning_steps": 10,
+    "training_episodes": 1500,
+    "evaluation_seeds": [0, 1, 2]
+}
